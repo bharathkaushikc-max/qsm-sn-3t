@@ -31,7 +31,7 @@ hpc/                   cluster job wrappers for the sweep (PBS)
 | Figure 7, measured against true susceptibility | `figures/fig_curve_walls.py` |
 | Figure 8, reference-placement sweep | `figures/fig_ref_sweep_report.py` |
 | Table 5, Challenge 2.0 benchmark | `experiments/digital/degrade_gates.m` |
-| Tables 2, 4, 6, the condition matrix and recovery | `experiments/digital/degrade_*.m` |
+| Tables 2, 3, 6, the condition matrix, nigra region and recovery | `experiments/digital/degrade_*.m` |
 | Table 7, measured tube orientation | `experiments/phantom/gd_axes.py` |
 | Table 8, susceptibility per tube | `experiments/phantom/gd_chi_walls.py` |
 | Table 9, reference schemes on synthetic data | `experiments/phantom/gd_ref_scheme_synth.py` |
