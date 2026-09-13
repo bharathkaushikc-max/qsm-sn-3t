@@ -1,0 +1,32 @@
+# data and results are not tracked
+data/
+results/
+*.dat
+*.mat
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+*.ima
+
+# generated figures
+*.png
+*.pdf
+!docs/**/*.png
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# matlab
+*.asv
+*.mex*
+slprj/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
